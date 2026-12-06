@@ -1,3 +1,9 @@
 https://www.offensive.agency/agents
 
 https://www.edr-telemetry.com/windows
+
+
+
+Blogs:
+
+https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents
