@@ -9,3 +9,8 @@ Blogs:
 https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents
 
 https://lolol.farm/
+
+
+Detection Engineering:
+
+https://github.com/0x4D31/awesome-threat-detection/blob/master/docs/specterops-CapabilityAbstraction.pdf
